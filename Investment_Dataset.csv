@@ -1,0 +1,76 @@
+User_ID,Full_Name,Occupation,Age,City,Monthly_Income,Monthly_Expense,Risk_Appetite,Investment_Duration,Investment_Knowledge,Purpose_of_Investment,Existing_Debt_Obligations,Maturity_Amount,Debt_to_Income_Ratio,Dependents,Liquidity_Need,Investment_Strategy
+1,Aarav Sharma,Software Engineer,28,Bengaluru,"?1,20,000","?55,000",High,10+ Years,Advanced,Wealth Creation,"?15,000","?2,50,00,000",12.5%,1,Low,Aggressive
+2,Priya Mehta,Doctor,35,Mumbai,"?2,00,000","?90,000",Moderate,7-10 Years,Intermediate,Retirement Planning,"?25,000","?1,80,00,000",12.5%,2,Medium,Balanced
+3,Rohan Verma,Government Employee,42,Delhi,"?75,000","?40,000",Low,5-7 Years,Beginner,Child Education,"?20,000","?45,00,000",26.7%,3,High,Conservative
+4,Sneha Iyer,Chartered Accountant,31,Chennai,"?1,10,000","?50,000",High,10+ Years,Advanced,Wealth Creation,"?10,000","?2,20,00,000",9.1%,0,Low,Aggressive
+5,Vikram Patel,Business Owner,48,Ahmedabad,"?3,50,000","?1,50,000",High,5-7 Years,Advanced,Tax Saving,"?80,000","?1,50,00,000",22.9%,4,Medium,Aggressive
+6,Ananya Nair,Teacher,38,Kochi,"?45,000","?28,000",Low,3-5 Years,Beginner,Emergency Fund,"?5,000","?12,00,000",11.1%,2,High,Conservative
+7,Rahul Gupta,Sales Manager,33,Pune,"?85,000","?45,000",Moderate,7-10 Years,Intermediate,Home Purchase,"?18,000","?85,00,000",21.2%,1,Medium,Balanced
+8,Kavya Reddy,Data Analyst,27,Hyderabad,"?95,000","?42,000",High,10+ Years,Advanced,Wealth Creation,?0,"?2,00,00,000",0.0%,0,Low,Aggressive
+9,Amit Singh,Banker,44,Lucknow,"?90,000","?55,000",Moderate,5-7 Years,Intermediate,Retirement Planning,"?22,000","?60,00,000",24.4%,3,Medium,Balanced
+10,Divya Joshi,HR Manager,30,Jaipur,"?65,000","?38,000",Moderate,5-7 Years,Intermediate,Child Education,"?8,000","?50,00,000",12.3%,1,Medium,Balanced
+11,Sanjay Kumar,Engineer,52,Kolkata,"?1,00,000","?60,000",Low,3-5 Years,Beginner,Retirement Planning,"?30,000","?35,00,000",30.0%,4,High,Conservative
+12,Pooja Agarwal,Lawyer,36,Delhi,"?1,80,000","?80,000",High,10+ Years,Advanced,Wealth Creation,"?20,000","?3,50,00,000",11.1%,0,Low,Aggressive
+13,Nikhil Tiwari,Architect,29,Mumbai,"?80,000","?40,000",Moderate,7-10 Years,Intermediate,Home Purchase,"?12,000","?90,00,000",15.0%,0,Low,Balanced
+14,Ritu Sharma,Homemaker,40,Bhopal,?0,"?25,000",Low,3-5 Years,Beginner,Child Education,?0,"?8,00,000",0.0%,3,High,Conservative
+15,Suresh Pillai,Pharmacist,45,Coimbatore,"?70,000","?42,000",Low,5-7 Years,Beginner,Retirement Planning,"?15,000","?40,00,000",21.4%,2,High,Conservative
+16,Neha Chopra,Marketing Manager,32,Gurugram,"?1,20,000","?65,000",High,10+ Years,Advanced,Wealth Creation,"?25,000","?2,80,00,000",20.8%,1,Low,Aggressive
+17,Ajay Pandey,Police Officer,38,Patna,"?55,000","?35,000",Low,5-7 Years,Beginner,Child Education,"?10,000","?30,00,000",18.2%,3,High,Conservative
+18,Meera Krishnan,Dentist,34,Bengaluru,"?1,60,000","?70,000",Moderate,7-10 Years,Intermediate,Tax Saving,"?30,000","?1,40,00,000",18.8%,1,Medium,Balanced
+19,Prakash Yadav,Farmer,50,Nagpur,"?30,000","?22,000",Low,3-5 Years,Beginner,Emergency Fund,"?5,000","?6,00,000",16.7%,5,High,Conservative
+20,Shreya Bhatt,UX Designer,26,Pune,"?75,000","?35,000",High,10+ Years,Intermediate,Wealth Creation,?0,"?1,60,00,000",0.0%,0,Low,Aggressive
+21,Karan Malhotra,Investment Banker,30,Mumbai,"?3,00,000","?1,20,000",High,10+ Years,Advanced,Wealth Creation,?0,"?6,00,00,000",0.0%,0,Low,Aggressive
+22,Sunita Devi,Nurse,36,Chandigarh,"?50,000","?32,000",Low,5-7 Years,Beginner,Child Education,"?8,000","?28,00,000",16.0%,2,High,Conservative
+23,Deepak Nambiar,IT Consultant,39,Bengaluru,"?1,80,000","?90,000",Moderate,7-10 Years,Advanced,Wealth Creation,"?35,000","?1,60,00,000",19.4%,2,Medium,Balanced
+24,Alka Verma,Fashion Designer,28,Delhi,"?60,000","?35,000",Moderate,5-7 Years,Intermediate,Home Purchase,"?5,000","?55,00,000",8.3%,0,Medium,Balanced
+25,Manish Agarwal,Accountant,41,Surat,"?80,000","?50,000",Low,3-5 Years,Beginner,Retirement Planning,"?20,000","?32,00,000",25.0%,3,High,Conservative
+26,Lakshmi Menon,Scientist,37,Hyderabad,"?1,30,000","?60,000",Moderate,7-10 Years,Advanced,Tax Saving,"?15,000","?1,30,00,000",11.5%,1,Low,Balanced
+27,Tarun Jain,Textile Businessman,55,Surat,"?2,50,000","?1,00,000",Moderate,5-7 Years,Intermediate,Retirement Planning,"?50,000","?1,20,00,000",20.0%,2,High,Balanced
+28,Pallavi Singh,Software Developer,25,Hyderabad,"?85,000","?38,000",High,10+ Years,Advanced,Wealth Creation,?0,"?2,20,00,000",0.0%,0,Low,Aggressive
+29,Hemant Rawat,Army Officer,43,Dehradun,"?90,000","?45,000",Moderate,7-10 Years,Intermediate,Child Education,"?10,000","?1,00,00,000",11.1%,3,Medium,Balanced
+30,Shweta Mishra,Content Creator,29,Mumbai,"?70,000","?40,000",High,5-7 Years,Intermediate,Wealth Creation,?0,"?90,00,000",0.0%,0,Low,Aggressive
+31,Girish Rao,Professor,47,Mysuru,"?75,000","?45,000",Low,5-7 Years,Intermediate,Retirement Planning,"?12,000","?50,00,000",16.0%,2,Medium,Conservative
+32,Bhavna Shah,Jewellery Designer,33,Ahmedabad,"?90,000","?48,000",Moderate,7-10 Years,Intermediate,Home Purchase,"?18,000","?95,00,000",20.0%,1,Medium,Balanced
+33,Rajeev Nair,Restaurant Owner,46,Kochi,"?2,00,000","?1,10,000",High,5-7 Years,Intermediate,Business Expansion,"?60,000","?90,00,000",30.0%,3,Medium,Aggressive
+34,Anita Pandey,Social Worker,39,Varanasi,"?35,000","?25,000",Low,3-5 Years,Beginner,Child Education,"?5,000","?9,00,000",14.3%,3,High,Conservative
+35,Mohit Kapoor,Pilot,34,Delhi,"?2,50,000","?1,00,000",High,10+ Years,Advanced,Wealth Creation,"?40,000","?4,00,00,000",16.0%,1,Low,Aggressive
+36,Yamini Reddy,Chartered Accountant,32,Bengaluru,"?1,15,000","?55,000",High,10+ Years,Advanced,Tax Saving,"?10,000","?2,40,00,000",8.7%,0,Low,Aggressive
+37,Santosh Pal,Electrician,40,Kolkata,"?35,000","?25,000",Low,3-5 Years,Beginner,Emergency Fund,"?5,000","?8,00,000",14.3%,3,High,Conservative
+38,Kritika Bhardwaj,Psychologist,31,Gurugram,"?95,000","?50,000",Moderate,7-10 Years,Intermediate,Home Purchase,"?15,000","?1,10,00,000",15.8%,0,Medium,Balanced
+39,Varun Tomar,Stock Broker,27,Mumbai,"?1,50,000","?65,000",High,10+ Years,Advanced,Wealth Creation,?0,"?3,50,00,000",0.0%,0,Low,Aggressive
+40,Sarita Kumari,Mid-School Teacher,44,Patna,"?40,000","?30,000",Low,5-7 Years,Beginner,Child Education,"?5,000","?20,00,000",12.5%,3,High,Conservative
+41,Piyush Srivastava,Civil Engineer,36,Lucknow,"?88,000","?50,000",Moderate,7-10 Years,Intermediate,Home Purchase,"?20,000","?90,00,000",22.7%,2,Medium,Balanced
+42,Farah Khan,Event Manager,30,Mumbai,"?75,000","?42,000",Moderate,5-7 Years,Intermediate,Wedding Fund,"?10,000","?50,00,000",13.3%,0,Medium,Balanced
+43,Harish Gowda,Agricultural Officer,48,Bengaluru,"?65,000","?40,000",Low,5-7 Years,Beginner,Retirement Planning,"?10,000","?40,00,000",15.4%,4,High,Conservative
+44,Tanvi Mehta,Interior Designer,28,Pune,"?70,000","?38,000",Moderate,7-10 Years,Intermediate,Home Purchase,?0,"?1,00,00,000",0.0%,0,Low,Balanced
+45,Siddharth Roy,Media Professional,35,Kolkata,"?90,000","?55,000",Moderate,5-7 Years,Intermediate,Child Education,"?15,000","?65,00,000",16.7%,2,Medium,Balanced
+46,Archana Dixit,Nutritionist,33,Delhi,"?55,000","?35,000",Moderate,5-7 Years,Beginner,Emergency Fund,"?5,000","?35,00,000",9.1%,1,High,Conservative
+47,Naveen Khanna,Real Estate Agent,45,Gurugram,"?1,80,000","?90,000",High,7-10 Years,Intermediate,Wealth Creation,"?40,000","?1,50,00,000",22.2%,2,Medium,Aggressive
+48,Lata Shukla,Homemaker,52,Allahabad,?0,"?18,000",Low,3-5 Years,Beginner,Emergency Fund,?0,"?4,00,000",0.0%,2,High,Conservative
+49,Ashish Pande,Pharmaceutical Rep,31,Pune,"?70,000","?38,000",Moderate,7-10 Years,Intermediate,Home Purchase,"?10,000","?85,00,000",14.3%,0,Low,Balanced
+50,Roshni Kapoor,Fashion Blogger,26,Mumbai,"?60,000","?35,000",High,5-7 Years,Intermediate,Wealth Creation,?0,"?70,00,000",0.0%,0,Low,Aggressive
+51,Manoj Dwivedi,Bank Manager,49,Bhopal,"?95,000","?55,000",Low,5-7 Years,Intermediate,Retirement Planning,"?20,000","?60,00,000",21.1%,3,High,Conservative
+52,Prathima Nair,Software Architect,38,Hyderabad,"?2,00,000","?85,000",High,10+ Years,Advanced,Wealth Creation,"?20,000","?4,50,00,000",10.0%,1,Low,Aggressive
+53,Dilip Rana,Mechanic,42,Rajkot,"?40,000","?28,000",Low,3-5 Years,Beginner,Child Education,"?8,000","?15,00,000",20.0%,3,High,Conservative
+54,Kriti Agarwal,Startup Founder,29,Bengaluru,"?1,50,000","?80,000",High,10+ Years,Advanced,Business Expansion,"?20,000","?2,50,00,000",13.3%,0,Low,Aggressive
+55,Omprakash Jha,Journalist,37,Delhi,"?65,000","?42,000",Moderate,5-7 Years,Intermediate,Home Purchase,"?10,000","?55,00,000",15.4%,2,Medium,Balanced
+56,Sudha Rao,Homemaker,45,Chennai,?0,"?22,000",Low,3-5 Years,Beginner,Child Education,?0,"?6,00,000",0.0%,3,High,Conservative
+57,Chirag Desai,Textile Trader,40,Surat,"?1,60,000","?80,000",High,7-10 Years,Intermediate,Business Expansion,"?35,000","?1,40,00,000",21.9%,2,Medium,Aggressive
+58,Ishita Bajaj,Research Analyst,27,Mumbai,"?1,00,000","?48,000",High,10+ Years,Advanced,Wealth Creation,?0,"?2,20,00,000",0.0%,0,Low,Aggressive
+59,Bhanu Pratap,Police Inspector,46,Jaipur,"?75,000","?48,000",Low,5-7 Years,Beginner,Retirement Planning,"?15,000","?45,00,000",20.0%,4,High,Conservative
+60,Trisha Kapoor,Graphic Designer,25,Pune,"?55,000","?30,000",Moderate,7-10 Years,Intermediate,Home Purchase,?0,"?80,00,000",0.0%,0,Low,Balanced
+61,Ganesh Murthy,Software Engineer,33,Chennai,"?1,05,000","?52,000",High,10+ Years,Advanced,Wealth Creation,"?12,000","?2,10,00,000",11.4%,0,Low,Aggressive
+62,Babita Gupta,Ayurvedic Doctor,41,Varanasi,"?60,000","?40,000",Low,5-7 Years,Beginner,Retirement Planning,"?10,000","?35,00,000",16.7%,2,High,Conservative
+63,Sameer Wagh,Financial Advisor,35,Pune,"?1,30,000","?60,000",High,10+ Years,Advanced,Wealth Creation,"?15,000","?2,80,00,000",11.5%,1,Low,Aggressive
+64,Rekha Subramaniam,IAS Officer,43,Chennai,"?1,20,000","?60,000",Moderate,7-10 Years,Advanced,Child Education,"?10,000","?1,20,00,000",8.3%,2,Low,Balanced
+65,Nitin Agarwal,App Developer,28,Noida,"?90,000","?42,000",High,10+ Years,Advanced,Wealth Creation,?0,"?2,00,00,000",0.0%,0,Low,Aggressive
+66,Preeti Rastogi,School Principal,50,Kanpur,"?80,000","?50,000",Low,5-7 Years,Intermediate,Retirement Planning,"?15,000","?50,00,000",18.8%,2,High,Conservative
+67,Vivek Bhatia,Hotel Manager,38,Jaipur,"?1,00,000","?60,000",Moderate,5-7 Years,Intermediate,Child Education,"?20,000","?75,00,000",20.0%,2,Medium,Balanced
+68,Sunanda Pillai,ISRO Scientist,36,Thiruvananthapuram,"?1,40,000","?65,000",Moderate,7-10 Years,Advanced,Wealth Creation,"?10,000","?1,60,00,000",7.1%,1,Low,Balanced
+69,Rajendra Singh,Retired Government Officer,61,Delhi,"?45,000","?35,000",Low,3-5 Years,Beginner,Emergency Fund,?0,"?20,00,000",0.0%,1,High,Conservative
+70,Aisha Siddiqui,CA Student,24,Mumbai,"?30,000","?20,000",High,10+ Years,Intermediate,Wealth Creation,?0,"?80,00,000",0.0%,0,Low,Aggressive
+71,Dinesh Choudhary,Dairy Farmer,47,Jaipur,"?55,000","?38,000",Low,3-5 Years,Beginner,Child Education,"?12,000","?25,00,000",21.8%,4,High,Conservative
+72,Shilpa Jain,Ophthalmologist,39,Bhopal,"?1,75,000","?80,000",Moderate,7-10 Years,Advanced,Tax Saving,"?25,000","?1,80,00,000",14.3%,1,Low,Balanced
+73,Mohd. Aslam,Retail Shop Owner,44,Hyderabad,"?90,000","?58,000",Moderate,5-7 Years,Intermediate,Business Expansion,"?25,000","?70,00,000",27.8%,3,High,Balanced
+74,Harpreet Kaur,Airline Crew,30,Amritsar,"?85,000","?45,000",High,7-10 Years,Intermediate,Home Purchase,"?10,000","?1,20,00,000",11.8%,0,Low,Aggressive
+75,Abhijit Das,Economist,53,Kolkata,"?1,50,000","?75,000",Moderate,5-7 Years,Advanced,Retirement Planning,"?20,000","?1,40,00,000",13.3%,2,Medium,Balanced
